@@ -1,8 +1,12 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "v0 thiếu quy tắc xử lý đầu vào rỗng, size <= 0 và giữ phần dư cuối khi chia batch (chunk), khiến 3 tác vụ dev-chunk-* trượt evaluator ở tag edge_empty.",
+  "lesson": "When chunking items into batches, reject empty input and nonpositive size, and keep the final partial batch.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "predicted_delta_pp": 12.5,
+  "predicted_token_change_pct": 8.0
 }
