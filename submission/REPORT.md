@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Dùng ngưỡng mẫu chuẩn trong template (`min_net_gain=4`, `max_broken=2`, `max_protected_broken=0`, `max_critical=0`, `max_token_increase_pct=20`, `require_significance=false`, `alpha=0.10`): trên 40 cặp val, mức tăng ròng ≥ 4 cặp (+10 pp) đủ rõ rệt, chặn làm hỏng quá 2 bài hoặc bất kỳ bài protected/critical nào, và giới hạn tăng token ≤ 20% để tránh nhồi context. |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
